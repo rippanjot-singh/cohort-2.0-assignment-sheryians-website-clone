@@ -1,0 +1,534 @@
+@font-face{
+    font-family: 'neue-sheryians';
+    src: url(fonts/NeueMachina-Regular_DQCmjH1st.ttf);
+}
+@font-face{
+    font-family: juan;
+    src: url(fonts/fonnts.com-juana-thin.otf);
+}
+@font-face{
+    font-family:neuemachina-sheryians-light;
+    src: url(fonts/NeueMachina-Light_gwWCZxVuQl.ttf);
+}
+@font-face{
+    font-family: 'helvetica';
+    src: url(fonts/HelveticaNowDisplay-Bold_VMHV5twUMR_2SBNfxj1ry\ \(1\).woff2);
+}
+@font-face{
+    font-family: 'helvetica-thin';
+    src: url(fonts/HelveticaNowDisplay-Light_M4nzWhve6k_k7HolyzL10.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'neue-sheryians', sans-serif;
+}
+.navbar{
+    z-index: 100;
+    width: 100%;
+    height: 8vh;
+    position: sticky;
+    top: 0;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+body{
+    background-image: url(svg/background.svg);
+    background-size: 107%;
+    justify-content: space-around;
+}
+.logo-img{
+        width: 2.5rem;
+    margin-right: 1.7rem;
+    margin-top: -1rem;
+    margin-left: 5rem;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+}
+li{
+    list-style: none;
+    display: inline;
+}
+.logo{
+    gap: 0.5rem;
+    display: flex;
+    align-items: center;
+    
+}   
+.profile{
+    /* width: 2.5rem; */
+    border-radius: 50%;
+}
+.menu ul{
+    gap: 3.5rem;
+    display: flex;
+    align-items: center;
+}
+.menu{
+    padding-left: 720px;
+    color: white;
+}
+.sheryians-logo-text{
+        color: white;
+    margin-top: -0.8rem;
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin-left: -16px;
+}
+
+.menu ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.red-color{
+    color: rgb(190, 82, 75);
+    font-weight: bold;
+    font-size: large;
+    animation: red-color 2s infinite;
+    scale: 1.1;
+}
+
+@keyframes red-color{
+    0% {
+    transform: translateX(0px);
+}
+10% {
+    transform: translateX(-7px);
+}
+20% {
+    transform: translateX(7px);
+}
+30% {
+    transform: translateX(-4px);
+}
+40% {
+    transform: translateX(4px);
+}
+50% {
+    transform: translateX(0px);
+}
+100% {
+    transform: translateX(0px);
+}
+}
+.text-highlight{
+    color: #24CFA6;
+}
+.stylish-text{
+    font-family: juan, sans-serif;
+    font-style: italic;
+}
+.main-heading{
+    font-size: 5.7rem;
+    text-align: center;
+    margin-top: 10rem;
+    color: white;
+    line-height: 0.845;
+    font-weight: 100;
+    font-family: neuemachina-sheryians-light, sans-serif;
+}
+.section-main{
+    /* justify-content: space-around; */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+}
+.main-button-container{
+    margin-top: 60px;
+    padding:0.45em 1.5em;
+    background-color: #24CFA6;
+    height: 30px;
+    font-family: sans-serif;
+    font-weight: 300;
+    font-size: 1.5rem;
+    border-radius: 10px;
+}
+.side-text{
+        font-family: neuemachina-sheryians-light, sans-serif;
+    color: white;
+    font-size: 0.90em;
+    width: 16em;
+    text-align: left;
+    margin-top: -8rem;
+    line-height: 1;
+    margin-left: 1014px;
+}
+.highlight{
+    color: #24CFA6;
+}
+.bottom-main{
+    color: white;
+    margin-top: 235px;
+}
+.milestone h1{
+    font-family: helvetica, sans-serif;
+    font-size: 2rem;
+}
+.milestone p{
+    font-family: neuemachina-sheryians-light, sans-serif;
+    font-size: 1.4rem;
+}
+.milestone-parent{
+    display: flex;
+    gap: 7.5rem;
+    text-align: center;
+}
+.view{
+  display: flex;
+  flex-direction: column;     /* stack text, video, button */
+  justify-content: center;    /* vertical center */
+  align-items: center;        /* horizontal center */
+  min-height: 100vh;
+}
+.view-text-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.view-text{
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.yt-video{
+    margin-top: 3rem;
+    border-radius: 25px;
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Hides the scrollbar */
+}
+.view-button-parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.btn{
+    margin-top: 50px;
+    text-align: center;
+    width: fit-content;
+    cursor: pointer;
+    background-color: #24CFA6;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-family: sans-serif;
+    font-weight:500;
+    font-size: 1.3rem;
+}
+.courses{
+    position: relative;
+}
+.courses div h1{
+    color: white;
+    font-size: 2.7rem;
+    margin-left: 5rem;
+    margin-top: 8rem;
+    margin-bottom: 0;
+    font-family: neuemachina-sheryians-light, sans-serif;
+    font-weight: 100;
+}
+.card{
+    position: relative;
+    margin-top: 5rem;
+        width: 400px;
+    height: 515px;
+    border-radius: 15px;
+    /* background-color: #24CFA6; */
+    background-color: #171717;
+}
+.card img{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 400px;
+    height: 230px;
+}
+.course-name{
+    color: white;
+    font-size: 1.6rem;
+    margin-top: 1.5rem;
+    margin-left: 1.5rem;
+    font-family: helvetica-thin;
+    font-weight: 100;
+}
+.course-language{
+    text-align: center;
+    justify-content: center;
+    padding: 1px;
+    padding-top: 5px;
+    background-color: #2C2C2C;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin-top: 1.3rem;
+    margin-left: 1.1rem;
+} 
+.course-price{
+    margin-top: 52px;
+    margin-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    font-family: helvetica-thin;
+    color: #24CFA6;
+    font-size:18px;
+}
+.course-price span{
+    display: flex;
+    color: white;
+}
+.course-price div{
+    display: flex;
+    gap: 13px;
+}
+.price{
+    font-size: 1.2rem;
+    font-size: 25px;
+    font-weight: 600;
+}
+.original-price{
+    color: rgb(63, 62, 62);
+    text-decoration: line-through;
+    font-weight: 300;
+    font-size: 1rem;
+}
+.course-discount{
+    justify-content: center;
+    border-radius: 5px;
+    padding: 5px;
+    width: 70px;
+    text-align: center;
+    background-color: white;
+    margin-left: 18rem;
+    display: flex;
+    font-family: helvetica-thin;
+    font-size:13px;
+    font-weight: bold;
+    margin-top: -30px;
+}
+.cards{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 35px;
+    row-gap: 100px;
+    flex-wrap: wrap;
+}
+.course-live{
+    text-align: center;
+    justify-content: center;
+    padding: 1px;
+    padding-top: 5px;
+    background-color: #882727;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin-top: 1.3rem;
+    margin-left: 1.3rem;
+    
+}
+.live-lang-parent{
+    font-weight: 700;
+    font-family: helvetica-thin;
+    color: white;
+    display: flex;
+}
+.detail-btn{
+    font-size: 25px;
+    margin-top: 65px;
+    font-family: helvetica;
+    font-weight: 900;
+    padding: 10px 130px;
+    border-radius: 10px;
+    background-color: #24CFA6;
+    cursor: pointer
+}
+.ddc{
+    margin-top: 80px;
+}
+.course-language-hindi{
+    background-color: #2C2C2C;
+    width: 40px;
+    margin-top: 1.1rem;
+    margin-left: 1.3rem;
+    border-radius: 5px;
+    padding: 10px;
+}
+.top-companies div:nth-child(1){
+    font-size: 3rem;
+    text-align: center;
+    color: white;
+    margin-top: 18rem;
+    margin-bottom: 0;
+    font-family: neuemachina-sheryians-light, sans-serif;
+    font-weight: 100;
+}
+.top-companies{
+    align-items: center;
+}
+.top-companies img{
+    margin-top: 4rem;
+    margin-left: 225px;
+}
+.std-btn{
+    margin: auto;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+        padding: 0.60em 1.7em;
+        background-color: #24CFA6;
+    width: fit-content;
+    color: black;
+    border-radius: 0.4em;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    font-size: 25px;
+    font-family: helvetica;
+    font-weight: 100;
+}
+footer {
+    height: 400PX;
+  color: white;
+  font-family: helvetica, sans-serif;
+  margin-top: 9rem;
+}
+
+.thin-line-div {
+  height: 1px;
+  background-color: #555;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 5rem;
+  flex-wrap: wrap; /* so it’s responsive */
+  gap: 3rem;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+}
+
+.footer-logo {
+  max-width: 250px;
+}
+
+.footer-logo img {
+  width: 3.5rem;
+}
+
+.footer-logo p {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.socials {
+  display: flex;
+  margin-top: 1.2rem;
+}
+
+.socials img {
+  width: 20px;
+  height: 18px;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+
+.company {
+    font-family: helvetica-thin;
+    font-weight: 100;
+  min-width: 180px; /* keeps the block steady in landscape */
+}
+
+.company h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.company ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column; /* force portrait order */
+  gap: 0.6rem; /* spacing between items */
+}
+
+.company ul li {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.company ul li:hover {
+  color: #24CFA6;
+}
+.community{
+    font-family: helvetica-thin;
+    font-weight: 100;
+}
+.community h2{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.community p:hover{
+    color: #24CFA6;
+    cursor: pointer;
+}
+.get-in-touch{
+    font-family: helvetica-thin;
+    font-weight: 100;
+}
+.get-in-touch h2{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.get-in-touch p:hover{
+    color: #24CFA6;
+    cursor: pointer;
+}
+.get-in-touch P:nth-child(2){
+    font-weight: bold;
+}
+span .no-highlight:hover{
+    color: white;
+}
+.copyright{
+    text-align: center;
+    font-family: helvetica;
+    font-size: medium;
+    font-weight: 100;
+    margin-top: 11.5rem;
+    color: white;
+    padding-bottom:2rem ;
+}
+.copyright-div{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
